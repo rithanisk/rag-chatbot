@@ -1,0 +1,25 @@
+# Core dependencies
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+
+# LlamaIndex for embeddings and document processing
+llama-index>=0.9.0
+llama-index-embeddings-huggingface>=0.1.0
+llama-index-readers-file>=0.1.0
+
+# Vector database
+weaviate-client>=4.0.0
+
+# Document parsing
+pypdf>=3.17.0
+python-docx>=1.1.0
+markdown>=3.5.0
+
+# LLM clients
+mistralai>=0.1.0
+ollama>=0.1.0
+
+# Utilities
+tqdm>=4.66.0
+numpy>=1.24.0
+
